@@ -74,3 +74,5 @@ gen-external-apklibs
 .Trashes
 ehthumbs.db
 Thumbs.db
+config.bat
+node_modules
